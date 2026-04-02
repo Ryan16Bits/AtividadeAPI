@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Site Quote Store</title>
+</head>
+<body>
+<header>
+	<a href="index.html">Voltar </a>
+	<h1 style="text-align: center"> 
+	<mark style="background-color: CornflowerBlue;">Store Quote (provisorio)</mark>
+</h1>
+
+<h3 style="text-align: center; font-weight: normal; background-color:lightblue">
+	Amostras
+</h3>
+<button type="button" onclick="criseExistencial()">Entrar em crise existencial</button>
+</header>
+<script>
+	function criseExistencial(){
+
+    document.body.style.backgroundColor = "#1a1a1a";
+    document.body.style.color = "white";
+
+}
+</script>
+
+		<!---TIO IROH--->
+<section>
+    <fieldset>
+        <legend><h1>Pack Tio Iroh - Avatar: A Lenda de Aang</h1></legend>
+	<p>“Você não deve ceder ao desespero. 
+	Se você se permitir ir por essa estrada, vai se render aos seus instintos mais baixos. 
+	Em épocas sombrias, temos que nos dar esperança. Esse é o sentido da força interior.” <br><i>Tio Iroh</i></p>
+
+	<p>“Você deve deixar o passado ir, para dar espaço ao futuro" <br><i>Tio Iroh</i></p>
+
+	<p>“A vida fica melhor quando você dexia a pressão de ser perfrito de lado" <br><i>Tio Iroh</i></p>
+<!---IMAGEM IROH--->
+	<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4RNcKGb9EQCIlimRaAJXvNA8UtJ3SVegdmw&s"; 
+	alt="Tio Iroh" width="200" height="200">
+    </fieldset>   
+    </section>
+
+		<!---MARCUS--->
+<section>
+    <fieldset>
+        <legend><h1>Pack Marcus the Worm (Inglês)</h1></legend>
+	<p>“You think it's this easy, Robert? You think it's a simple answer. 
+	It's, it's not. It's never what you think it is. 
+	In the end, what matters? Nothing, right? So you make it for yourself" <br><i>Marcus the Worm</i></p>
+
+	<p>“Apparently is not legal to launder $17.000 through a localy owned Greek restaurant" <br><i>Marcus the Worm</i></p>
+<!---IMAGEM MARCUS--->
+	<p id ="mensagem" style="display: block">Esse é Marcus, ele removeu a Carolina do Norte</p>
+	<button type="button" onclick="trocar()">Marcus</button>
+	<img src="marcus.png"; 
+	alt="Marcus the Worm" width="200" height="250">
+	<script>
+	let alter = false
+		function trocar() {
+			const text = document.getElementById("mensagem");
+			if (alter){
+				document.getElementById("text").innerHTML = "Esse é Marcus, ele removeu a Carolina do Norte";
+			 alter = false;}
+			else{
+				text.style.display="none";
+				alter = true;
+				}
+			
+			}
+	</script>
+    </fieldset>  
+    </section>
+
+		<!---IPPO--->
+<section>
+    <fieldset>
+        <legend>	<h1>Pack Hajime no Ippo (Inglês)</h1></legend>
+	<p>“Not everyone who works hard is rewarded. But! All those who succeed have worked hard!" <br><i>Kamogawa</i></p>
+
+	<p>Takamura-san, what does it mean to be strong?
+	How it feel to be strong?<br><i>Ippo Makunouchi</i></p>
+
+	<p>“Sometimes, no matter what kin of effort you put in, it just doesn't really pay off" <br><i>Kamogawa</i></p>
+<!---IMAGEM IPPO--->
+	<img src="Ippo.png"; 
+	alt="Ippo" width="200" height="250">
+    </fieldset>   
+    </section>
+
+		<!---DRAGON BALL--->
+<section>
+    <fieldset>
+        <legend><h1>Pack Dragon Ball</h1></legend>
+		<p>“Você não perde quando é derrotado, você perde quando desiste" <br><i>Vegeta</i></p>
+
+	<p>“Eu sou o principe dos sayajins e meu orgulho é grande mesmo que você controle meu corpo e minha mente, eu não obedecerei as ordens que você me der" <br><i>Vegeta</i></p>
+
+	<p>“Você pode destruir planetas, mas nunca destruirá o que eu sou" <br><i>Goku</i></p>
+<!---IMAGEM DRAGON BALL--->
+	<img src="https://static0.srcdn.com/wordpress/wp-content/uploads/2022/12/goku-vegeta-dragon-ball-super-featured.jpg"; 
+	alt="Ippo" width="250" height="200">
+    </fieldset>
+    </section>
+
+		<!---BLUE LOCK--->
+<section>
+    <fieldset>
+        <legend><h1>Pack Blue Lock</h1></legend>
+	<p>“A sorte desce igualmente apenas sobre aqueles que estão verdadeiramente preparados para lutar." <br><i>Jinpachi Ego</i></p>
+
+	<p>“Não é uma questão de fazer a escolha certa... eu farei com que o caminho que eu escolher seja o certo." <br><i>Meguru Bachira</i></p>
+
+	<p>"As desculpas são invenções de cérebros minúsculos que distorcem a realidade para ajusta-la"<br><i>Jinpachi Ego</i></p>
+<!---IMAGEM BLUE LOCK--->
+	<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW2b_6ySCO9kmFjDEHQsy8t274CL45TUjwgQ&s"; 
+	alt="blue lock" width="200" height="300">
+    </fieldset>
+</section>
+    
+ <!---ELDER SCROLLS--->
+<section>
+    <fieldset>
+        <legend><h1>Pack Elder Scrolls (Inglês)</h1></legend>
+        <p>"What is better? To be born good, or to overcome your evil nature through great effort?" <br><i>Paarthurnax - The Elder Scrolls V, Skyrim</i></p>
+        <p>"There are many hungers it is better to deny than to feed. Discipline against the lesser aids in denial of the greater."<br><i>Paarthurnax - The Elder Scrolls V, Skyrim</i></p>
+        <p>"I am whatever the people need me to be. A guardian. An oppressor. For some, too distant. For others, too meddlesome. I am the canvas upon which they paint their dreams and resentments. A vessel for their hopes and doubts. A mirror. Nothing more."<br><i>Sotha Sil - The Elder Scrolls Online, Clockwork City</i></p>
+ <!---IMAGEM ELDER SCROLLS--->
+        <img src="" alt="elder scrolls" width="200" height="200">
+    </fieldset>
+</section>
+    
+ <!---FALLOUT--->
+<section>
+    <fieldset>
+        <legend><h1>Pack Fallout (Inglês)</h1></legend>
+        <p>"War... war never changes."<br><i>Fallout 1</i></p>
+        <p>"I survived because the fire inside me burned brighter than the fire around me."<br><i>Joshua Graham - Fallout New Vegas</i></p>
+        <p>"It’s said that war, war never changes. But men do, through the roads they walk. And this road has reached its end."<br><i>Ulysses - Fallout New Vegas</i></p>
+ <!---IMAGEM FALLOUT--->
+        <img src="aaaa" alt="fallout" width="200" height="200">        
+    </fieldset>
+</section>
+    
+ <!---POKÉMON--->
+<section>
+    <fieldset>
+        <legend><h1>Pack Pokémon (Inglês)</h1></legend>
+        <p>"All lives touch other lives to create something anew and alive."<br><i>Pokémon Diamond, Pearl e Platinum</i></p>
+        <p>"You said you have a dream… That dream… Make it come true! Wonderful dreams and ideals give you the power to change the world! If anyone can, it's you! Well, then… Farewell!"<br><i>N - Pokémon Black e White</i></p>
+        <p>"I see now that the circumstances of one's birth are irrelevant. It is what you do with the gift of life that determines who you are."<br><i>Mewtwo - Pokémon, O Filme</i></p>
+ <!---IMAGEM ELDER POKÉMOM--->
+        <img src="aaaa" alt="pokémon" width="200" height="200">        
+    </fieldset>
+</section>
+    
+ <!---JUJUTSU KAISEN--->
+<section>
+    <fieldset>
+        <legend><h1>Pack Jujutsu Kaisen</h1></legend>
+        <p>"O amor é a maldição mais perversa de todas."<br><i>Satoru Gojo</i></p>
+        <p>"Você é o mais forte porque é Satoru Gojo, ou você é Satoru Gojo porque é o mais forte?"<br><i>Suguru Geto</i></p>
+        <p>"Não sei como me sentirei quando morrer, mas não quero me arrepender da maneira como vivi."<br><i>Yuji Itadori</i></p>
+ <!---IMAGEM JUJUTSU KAISEN--->
+        <img id="imagem()" src="jujutsu.jpg" alt="jujutsu kaisen" width="200" height="200">
+        <script>
+          var novaImagem = "gojo.jpeg";
+          function imagem() {
+          imagem().addEventListener('mouseover', function(event){
+              this.querySelector('img').src = novaImagem; 
+               }
+          }              
+        </script>        
+    </fieldset>
+</section>
+    
+<!---EPIC THE MUSICAL--->
+<section>
+    <fieldset>
+        <legend><h1>Pack EPIC, the Musical (Inglês)</h1></legend>
+        <p>"The blood on your hands is something you won't lose <br> All you can choose is whose"<br><i>Zeus</i></p>
+        <p>"I will fall in love with you <br> Over and over again <br> I don't care how, where or when <br> No matter how long it's been, you're mine <br> Don't tell me you're not the same person <br> You're always my husband <br> And I've been waiting, waiting"<br><i>Penelope</i></p>
+        <p>"I know life and fate are scary<br>But I wanna be legendary<br><i>Telêmaco</i></p>
+ <!---IMAGEM EPIC THE MUSICAL--->
+        <img src="aaaa" alt="epi" width="200" height="200">        
+    </fieldset>
+</section>
+	
+
+
+

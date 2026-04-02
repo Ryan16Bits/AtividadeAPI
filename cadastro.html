@@ -1,0 +1,118 @@
+<!DOCTYPE HTML>
+<html lang="pt-br">
+<head>
+	<link rel="stylesheet" href="style.css">
+	<title>Cadastro</title>
+</head>
+<header  style="background-color: lightgreen; font-family: Arial;">
+	<h1 style="text-align:center">
+		<mark style="background-color: CornflowerBlue;">Cadastro</mark>
+	</h1>
+</header>
+<main style="background-color: LimeGreen; font-family: Arial;">
+
+	<form method="get" action=".">
+		<fieldset>
+			<label for="nome">Nome completo:</label><br>
+			<input type="text" id="nome" name="nome"><br>
+		</fieldset>
+		<fieldset>
+			<label for="email">Email:</label><br>
+			<input type="email" id="email" name="email"><br>
+		</fieldset>
+		<fieldset>
+			<label for="tel">Telefone:</label><br>
+			<input type="tel" id="tel" name="tel"><br>
+		</fieldset>
+		<fieldset>
+			<label for="senha">Senha:</label><br>
+			<input type="password" id="senha" name="senha"><br>
+		</fieldset>
+		<fieldset>
+			<label for="sobre">Sobre você:</label><br>
+			<input type="textarea" id="sobre" name="sobre"><br>
+		</fieldset>
+		<fieldset>
+			<label for="estado">Estado:</label><br>
+			<select name="estado" id="estado">
+				<option value="">Escolha uma opção</option>
+				<option value="mg">Minas Gerais</option>
+				<option value="sp">São Paulo</option>
+				<option value="rj">Rio de Janeiro</option>
+				<option value="sc">Santa Catarina</option>
+				<option value="ac">Acre</option>
+			</select><br>
+		</fieldset>
+		<fieldset>
+			<label for="genero">Gênero:</label><br>
+			<input type="radio" id="masc" name="genero" value="Masculino">
+			<label for="masc">Masculino</label><br>
+			<input type="radio" id="fem" name="genero" value="Feminino">
+			<label for="fem">Feminino</label><br>
+			<input type="radio" id="sem" name="genero" value="Prefiro não informar">
+			<label for="sem">Prefiro não informar</label><br>
+			<input type="radio" id="meme" name="genero" value="Croissant">
+			<label for="meme">Croissant</label><br>
+		</fieldset>
+		<fieldset>
+			<label for="selecao">Interesses:</label><br>
+			<input type="checkbox" id="interesse1" name="interesse1" value="Programação">
+			<label for="interesse1">Programação</label><br>
+			<input type="checkbox" id="interesse2" name="interesse2" value="Programação">
+			<label for="interesse2">Design</label><br>
+			<input type="checkbox" id="interesse3" name="interesse3" value="Programação">
+			<label for="interesse3">Redes</label><br>
+			<input type="checkbox" id="interesse4" name="interesse4" value="Programação">
+			<label for="interesse4">Banco de Dados</label><br>
+			<input type="checkbox" id="interesse5" name="interesse5" value="Programação">
+			<label for="interesse5">Inteligência Artificial</label><br>
+		</fieldset>
+		<fieldset>
+			<label for="data">Data de nascimento:</label><br>
+			<input type="date" id="data" name="data"><br>
+		</fieldset>
+		<fieldset>
+			<label for="arquivo">Arquivo:</label><br>
+			<input type="file" id="arquivo" name="arquivo"><br>
+		</fieldset>
+		<fieldset>
+			<label for="cep">CEP:</label>
+			<input name="cep" type="text" id="cep" size="10" maxlength="9" onblur="pesquisacep(this.value);"><br>
+			<label for="rua">Rua:</label>
+			<input name="rua" type="text" id="rua" size="60"><br>
+			<label for="bairro">Bairro:</label>
+			<input name="bairro" type="text" id="bairro" size="40"><br>
+			<label for="cidade">Cidade:</label>
+			<input name="cidade" type="text" id="cidade" size="40"><br>
+			<label for="uf">Estado:</label>
+			<input name="uf" type="text" id="uf" size="2"><br>
+		</fieldset>
+		<fieldset>
+			<label for="cnpj">CNPJ:</label>
+			<input name="cnpj" type="text" id="cnpj" maxlength="14"><br>
+			<label for="nome">Nome:</label>
+			<input name="nome" type="text" id="nome" size="60"><br>
+			<label for="situacao">Situação:</label>
+			<input name="situacao" type="text" id="situacao" size="40"><br>
+			<label for="cidade">Cidade:</label>
+			<input name="cidade" type="text" id="cidade" size="40"><br>
+			<label for="uf">Estado:</label>
+			<input name="uf" type="text" id="uf" size="2"><br>
+		</fieldset>
+		<fieldset>
+			<label for="ip">IP:</label>
+			<input name="ip" type="text" id="ip" maxlength="12"><br>
+			<label for="cidade">Cidade:</label>
+			<input name="cidade" type="text" id="cidade"><br>
+			<label for="estado">Estado:</label>
+			<input name="estado" type="text" id="estado"><br>
+			<label for="pais">País:</label>
+			<input name="pais" type="text" id="pais"><br>
+		</fieldset>
+		<br>
+		<input type="submit" value="Enviar">
+		<input type="reset" value="Resetar">
+	</form>
+</main>
+<script src="api.js"></script>
+</html>
